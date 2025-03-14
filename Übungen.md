@@ -13,7 +13,7 @@ Der Input in die Funktion ist ein Positionswert des Encoders zwischen 0 und 4096
 Als Output wird der Winkel $\theta_1$ bzw. $\theta_2$ in Radianten gewünscht. Da die Winkelfunktionen periodisch sind, müssen die Winkel nicht in einem speziellen Bereich sein. Das heisst, dass beispielsweise entweder $-\pi$ oder $3\pi/2$ ausgegeben werden kann.
 
 ## b_forwKin.py
-Als einfacher Einstieg wird nur ein Teil der Vorwärtstransformation betrachtet. Es gilt die Position der Zeigerspitze im Koordinatensystem 3 zu berechnen. Dazu wurde bereits ein Punkt p definiert, der die Zeigerspitze in der Nullpunktlage beschreibt.
+Als einfacher Einstieg wird nur ein Teil der Vorwärtstransformation betrachtet. Es gilt die Position der Zeigerspitze im Koordinatensystem 3 zu berechnen. Dazu wurde bereits ein Punkt p definiert, der die Zeigerspitze in der Nullpunktlage beschreibt. In dieser sowie den folgenden Übungen dieser Übungsserie soll nur die Funktion `forward_kinematics` bearbeitet werden.
 
 Der Input in die Funktion ist der Encoderwert des Motors 2. Dieser wird mit der zuvor erstellten Funktion in $\theta_2$ umgerechnet.
 

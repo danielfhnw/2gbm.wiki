@@ -15,7 +15,7 @@ Als Output wird der Winkel $\theta_1$ bzw. $\theta_2$ in Radianten gewünscht. D
 ## b_forwKin.py
 Als einfacher Einstieg wird nur ein Teil der Vorwärtstransformation betrachtet. Es gilt die Position der Zeigerspitze im Koordinatensystem 3 zu berechnen. Dazu wurde bereits ein Punkt p definiert, der die Zeigerspitze in der Nullpunktlage beschreibt. In dieser sowie den folgenden Übungen dieser Übungsserie soll nur die Funktion `forward_kinematics` bearbeitet werden.
 
-![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/Koordinatensysteme_a.drawio.png)
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeA.drawio.png)
 
 Der Input in die Funktion ist der Encoderwert des Motors 2. Dieser wird mit der zuvor erstellten Funktion in $\theta_2$ umgerechnet.
 
@@ -23,6 +23,8 @@ Als Output wird der um $\theta_2$ gedrehte Punkt p gewünscht. Dies entspricht d
 
 ## c_forwKin.py
 Damit nicht nur Rotationen sondern auch Translationen einheitlich berechnet werden können, werden homogene Koordinaten und somit 4x4-Transformationsmatrizen eingeführt. In dieser Übung soll nun die Position der Zeigerspitze im Koordinatensystem 2 berechnet werden. Dazu muss die zuvor erarbeitete Rotation noch um eine Translation erweitert werden. Der Abstand zwischen den Drehpunkten der Motoren beträgt 75 mm.
+
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeB.drawio.png)
 
 Der Input in die Funktion ist erneut der Encoderwert des Motors 2.
 

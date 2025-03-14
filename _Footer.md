@@ -1,1 +1,1 @@
-Fragen oder Anmerkungen via Mail an mailto:daniel.jakober@fhnw.ch
+Fragen oder Anmerkungen via Mail an daniel.jakober@fhnw.ch

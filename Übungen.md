@@ -34,7 +34,7 @@ Die Inputs in die Funktion sind der Encoderwert des Motors 2 und der Encoderwert
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 1 gewünscht.
 
 ## e_forwKin.py
-Zum Schluss muss noch der Abstand zwischen Joystick und Drehpunkt des Motors 1 als Translation ergänzt werden. Der Abstand beträgt 65 mm.
+Zum Schluss muss noch der Abstand zwischen Joystick und Drehpunkt des Motors 1 als Translation ergänzt werden. Der Abstand beträgt 66 mm.
 
 Die Inputs in die Funktion sind erneut der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
 

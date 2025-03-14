@@ -33,6 +33,8 @@ Als Output wird die Position der Zeigerspitze im Koordinatensystem 2 gewünscht.
 ## d_forwKin.py
 Die zuvor erarbeitete Transformationskette soll nun um die Rotation des Motors 1 ergänzt werden. Dies entspricht der Koordinatentransformation ins Koordinatensystem 1.
 
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeD.drawio.png)
+
 Die Inputs in die Funktion sind der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
 
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 1 gewünscht.

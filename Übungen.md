@@ -3,7 +3,7 @@ Das Ziel dieser Übungsserie ist, die Vorwärtstransformation so zu berechnen, d
 
 Dazu wird sich in den folgenden Übungen in Zwischenschritten an die Lösung herangetastet. Als Grundlage dient die folgende Definition der Koordinatensysteme. Die IDs der Motoren werden auf 1 für den Motor näher am Joystick und 2 für den mit dem Zeiger definiert.
 
-BILD
+[BILD](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/Koordinatensysteme.drawio.png)
 
 ## a_remap.py
 Bevor mit der Vorwärtstransformation begonnen werden kann, müssen die Winkel aus den Encoderwerten berechnet werden. Dazu sind die beiden Funktionen `get_angle1` und `get_angle2` zu implementieren. 

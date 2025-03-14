@@ -8,7 +8,7 @@ Dazu wird sich in den folgenden Übungen in Zwischenschritten an die Lösung her
 ## a_remap.py
 Bevor mit der Vorwärtstransformation begonnen werden kann, müssen die Winkel aus den Encoderwerten berechnet werden. Dazu sind die beiden Funktionen `get_angle1` und `get_angle2` zu implementieren. 
 
-Der Input in die Funktion ist ein Positionswert des Encoders zwischen 0 und 4096. Dieser ist aufgrund der Montage des Motors nicht auf das Koordinatensystem ausgerichtet. Die Nullpunktlage sowie die Drehrichtung kann aus dem obenstehenden Bild abgeleitet werden.
+Der Input in die Funktion ist ein Positionswert des Encoders zwischen 0 und 4096. Dieser ist aufgrund der Montage des Motors nicht auf das Koordinatensystem ausgerichtet. Die Nullpunktlage kann aus dem obenstehenden Bild abgeleitet werden. Die Drehrichtung soll entsprechend der [Rechte-Hand-Regel](https://de.wikipedia.org/wiki/Drei-Finger-Regel) implementiert werden.
 
 Als Output wird der Winkel $\theta_1$ bzw. $\theta_2$ gewünscht. Da die Winkelfunktionen periodisch sind, müssen die Winkel nicht in einem speziellen Bereich sein. Das heisst, dass beispielsweise entweder $-\pi$ oder $3\pi/2$ ausgegeben werden kann.
 

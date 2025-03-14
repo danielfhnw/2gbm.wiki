@@ -47,3 +47,9 @@ Die Inputs in die Funktion sind erneut der Encoderwert des Motors 2 und der Enco
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 
 # Rückwärtstransformation
+Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen, dass die entsprechenden Motorpositionen für eine gegebene Position der Zeigerspitze angefahren werden können.
+
+## f_inv_remap.py
+
+## g_invKin.py
+

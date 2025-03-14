@@ -1,4 +1,4 @@
-# Vorwärts-Kinematik
+# Vorwärtstransformation
 ## a_remap.py
 
 ## b_forwKin.py
@@ -8,3 +8,5 @@
 ## d_forwKin.py
 
 ## e_forwKin.py
+
+# Rückwärtstransformation

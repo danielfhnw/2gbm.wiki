@@ -24,7 +24,7 @@ Als Output wird der um $\theta_2$ gedrehte Punkt p gewünscht. Dies entspricht d
 ## c_forwKin.py
 Damit nicht nur Rotationen sondern auch Translationen einheitlich berechnet werden können, werden homogene Koordinaten und somit 4x4-Transformationsmatrizen eingeführt. In dieser Übung soll nun die Position der Zeigerspitze im Koordinatensystem 2 berechnet werden. Dazu muss die zuvor erarbeitete Rotation noch um eine Translation erweitert werden. Der Abstand zwischen den Drehpunkten der Motoren beträgt 75 mm.
 
-![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeB.drawio.png)
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/Koordinatensysteme.drawio.png)
 
 Der Input in die Funktion ist erneut der Encoderwert des Motors 2.
 

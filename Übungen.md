@@ -17,12 +17,27 @@ Als einfacher Einstieg wird nur ein Teil der Vorwärtstransformation betrachtet.
 
 Der Input in die Funktion ist der Encoderwert des Motors 2. Dieser wird mit der zuvor erstellten Funktion in $\theta_2$ umgerechnet.
 
-Als Output wird der um $\theta_2$ gedrehte Punkt p gewünscht.
+Als Output wird der um $\theta_2$ gedrehte Punkt p gewünscht. Dies entspricht der Position der Zeigerspitze im Koordinatensystem 3.
 
 ## c_forwKin.py
+Damit nicht nur Rotationen sondern auch Translationen einheitlich berechnet werden können, werden homogene Koordinaten und somit 4x4-Transformationsmatrizen eingeführt. In dieser Übung soll nun die Position der Zeigerspitze im Koordinatensystem 2 berechnet werden. Dazu muss die zuvor erarbeitete Rotation noch um eine Translation erweitert werden. Der Abstand zwischen den Drehpunkten der Motoren beträgt 75 mm.
+
+Der Input in die Funktion ist erneut der Encoderwert des Motors 2.
+
+Als Output wird die Position der Zeigerspitze im Koordinatensystem 2 gewünscht.
 
 ## d_forwKin.py
+Die zuvor erarbeitete Transformationskette soll nun um die Rotation des Motors 1 ergänzt werden. Dies entspricht der Koordinatentransformation ins Koordinatensystem 1.
+
+Die Inputs in die Funktion sind der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
+
+Als Output wird die Position der Zeigerspitze im Koordinatensystem 1 gewünscht.
 
 ## e_forwKin.py
+Zum Schluss muss noch der Abstand zwischen Joystick und Drehpunkt des Motors 1 als Translation ergänzt werden.
+
+Die Inputs in die Funktion sind erneut der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
+
+Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 
 # Rückwärtstransformation

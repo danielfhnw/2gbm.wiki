@@ -22,7 +22,7 @@ Der Input in die Funktion ist der Encoderwert des Motors 2. Dieser wird mit der 
 Als Output wird der um $\theta_2$ gedrehte Punkt p gewünscht. Dies entspricht der Position der Zeigerspitze im Koordinatensystem 3.
 
 ## c_forwKin.py
-Damit nicht nur Rotationen sondern auch Translationen einheitlich berechnet werden können, werden homogene Koordinaten und somit 4x4-Transformationsmatrizen eingeführt. In dieser Übung soll nun die Position der Zeigerspitze im Koordinatensystem 2 berechnet werden. Dazu muss die zuvor erarbeitete Rotation noch um eine Translation erweitert werden. Der Abstand zwischen den Drehpunkten der Motoren beträgt 75 mm.
+Damit nicht nur Rotationen sondern auch Translationen einheitlich berechnet werden können, werden homogene Koordinaten und somit 4x4-Transformationsmatrizen eingeführt. Der Punkt p wird in den Nullpunkt vom Koordinatensystem 5 verschoben und dient als TCP. In dieser Übung soll nun die Position der Zeigerspitze im Koordinatensystem 2 berechnet werden. Dazu muss die zuvor erarbeitete Rotation noch um eine Translation erweitert werden. Der Abstand zwischen den Drehpunkten der Motoren beträgt 75 mm.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeC.drawio.png)
 
@@ -32,6 +32,8 @@ Als Output wird die Position der Zeigerspitze im Koordinatensystem 2 gewünscht.
 
 ## d_forwKin.py
 Die zuvor erarbeitete Transformationskette soll nun um die Rotation des Motors 1 ergänzt werden. Dies entspricht der Koordinatentransformation ins Koordinatensystem 1.
+
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeD.drawio.png)
 
 Die Inputs in die Funktion sind der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
 
@@ -45,3 +47,36 @@ Die Inputs in die Funktion sind erneut der Encoderwert des Motors 2 und der Enco
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 
 # Rückwärtstransformation
+Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen, dass die entsprechenden Motorpositionen für eine gegebene Position der Zeigerspitze angefahren werden können.
+
+## f_inv_remap.py
+
+## g_invKin.py
+Als Einstieg soll die Rückwärtskinematik für den Motor 2 im Koordinatensystem 3 berechnet werden.
+
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinG.drawio.png)
+
+Die Inputs in die Funktion sind die x- und y-Koordinate des Zielpunktes.
+
+Als Output wird die Sollposition des Motors 2 gewünscht.
+
+## h_check_workspace.py
+
+## i_invKin.py
+
+# Synchronisierte Bewegungen
+Das Ziel dieser Übungsserie ist, die Bewegungen der beiden Motoren so aufeinander abzustimmen, dass sie gleichzeitig fertig sind.
+
+## j_syncMove.py
+Die in der Übung [i_invKin.py](https://github.com/danielfhnw/2gbm/wiki/%C3%9Cbungen#i_invkinpy) erarbeiteten Sollpositionen der Motoren sollen nun um eine Sollgeschwindigkeit erweitert werden, die es ermöglicht, dass beide Motoren gleichzeitig fertig sind.
+
+Die Inputs in die Funktion sind die Positionen und Sollwerte der Motoren.
+
+Als Output werden die beiden Sollgeschwindigkeiten der Motoren gewünscht.
+
+## k_syncMove.py
+Da in gewissen Anwendungen eine Maximalgeschwindigkeit nicht überschritten werden darf oder man bewusst langsamer fahren möchte, sollen die Sollgeschwindigkeiten entsprechend skaliert werden. In dieser Übung gilt eine Maximalgeschwindigkeit von 1000.
+
+Die Inputs in die Funktion sind die unskalierten Sollgeschwindigkeiten.
+
+Als Output werden die beiden skalierten Sollgeschwindigkeiten gewünscht.

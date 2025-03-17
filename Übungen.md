@@ -61,7 +61,7 @@ Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen,
 Das Ziel dieser Übungsserie ist, die Bewegungen der beiden Motoren so aufeinander abzustimmen, dass sie gleichzeitig fertig sind.
 
 ## j_syncMove.py
-Die in der Übung (i_invKin.py)[https://github.com/danielfhnw/2gbm/wiki/%C3%9Cbungen#i_invkinpy] erarbeiteten Sollpositionen der Motoren sollen nun um eine Sollgeschwindigkeit erweitert werden, die es ermöglicht, dass beide Motoren gleichzeitig fertig sind.
+Die in der Übung [i_invKin.py](https://github.com/danielfhnw/2gbm/wiki/%C3%9Cbungen#i_invkinpy) erarbeiteten Sollpositionen der Motoren sollen nun um eine Sollgeschwindigkeit erweitert werden, die es ermöglicht, dass beide Motoren gleichzeitig fertig sind.
 
 Die Inputs in die Funktion sind die Positionen und Sollwerte der Motoren.
 

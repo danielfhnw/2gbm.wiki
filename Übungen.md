@@ -53,3 +53,6 @@ Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen,
 
 ## g_invKin.py
 
+## h_check_workspace.py
+
+## i_invKin.py

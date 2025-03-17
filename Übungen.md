@@ -50,9 +50,15 @@ Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen, dass die entsprechenden Motorpositionen für eine gegebene Position der Zeigerspitze angefahren werden können.
 
 ## f_inv_remap.py
+Bevor mit der Rückwärtstransformation begonnen werden kann, müssen die Sollpositionen der Motoren aus den Sollwinkeln berechnet werden können. Dazu sind die beiden Funktionen `get_servo1` und `get_servo2` zu implementieren. 
+
+Der Input in die Funktion ist ein Sollwinkel in Radianten.
+
+Als Output wird die Sollposition des jeweiligen Motors gewünscht. ACHTUNG: Aufgrund von Datentypenkonversionen im Servo ist der Sollwert des Motors im Negativen invertiert (z.B. -400 -> -32'368 und -30'000 -> -2768).
+
 
 ## g_invKin.py
-Als Einstieg soll die Rückwärtskinematik für den Motor 2 im Koordinatensystem 3 berechnet werden.
+Als Einstieg soll die Rückwärtstransformation für den Motor 2 im Koordinatensystem 3 berechnet werden.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinG.drawio.png)
 
@@ -61,8 +67,22 @@ Die Inputs in die Funktion sind die x- und y-Koordinate des Zielpunktes.
 Als Output wird die Sollposition des Motors 2 gewünscht.
 
 ## h_check_workspace.py
+Danach soll eine Funktion implementiert werden, die prüft, ob ein gewünschter Punkt im Arbeitsbereich liegt. Die Konfiguration wird auf Ellenbogen links fixiert.
+
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/Workspace.drawio.png)
+
+Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
+
+Als Output entweder True oder False gewünscht, je nach dem ob der Punkt innerhalb oder ausserhalb des Arbeitsbereichs ist.
 
 ## i_invKin.py
+Schlussendlich soll die Rückwärtstransformation für das gesamte 2GBM im Koordinatensystem 1 berechnet werden.
+
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinI.drawio.png)
+
+Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
+
+Als Output werden die Sollpositionen der Motoren gewünscht.
 
 # Synchronisierte Bewegungen
 Das Ziel dieser Übungsserie ist, die Bewegungen der beiden Motoren so aufeinander abzustimmen, dass sie gleichzeitig fertig sind.

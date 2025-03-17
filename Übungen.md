@@ -67,8 +67,13 @@ Die Inputs in die Funktion sind die x- und y-Koordinate des Zielpunktes.
 Als Output wird die Sollposition des Motors 2 gewünscht.
 
 ## h_check_workspace.py
+Danach soll eine Funktion implementiert werden, die prüft, ob ein gewünschter Punkt im Arbeitsbereich liegt. Die Konfiguration wird auf Ellenbogen links fixiert.
 
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/Workspace.drawio.png)
 
+Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
+
+Als Output entweder True oder False gewünscht, je nach dem ob der Punkt innerhalb oder ausserhalb des Arbeitsbereichs ist.
 
 ## i_invKin.py
 Schlussendlich soll die Rückwärtstransformation für das gesamte 2GBM im Koordinatensystem 1 berechnet werden.

@@ -50,7 +50,11 @@ Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen, dass die entsprechenden Motorpositionen für eine gegebene Position der Zeigerspitze angefahren werden können.
 
 ## f_inv_remap.py
+Bevor mit der Rückwärtstransformation begonnen werden kann, müssen die Sollpositionen der Motoren aus den Sollwinkeln berechnet werden können. Dazu sind die beiden Funktionen `get_servo1` und `get_servo2` zu implementieren. 
 
+Der Input in die Funktion ist ein Sollwinkel in Radianten.
+
+Als Output wird die Sollposition des jeweiligen Motors gewünscht. ACHTUNG: Aufgrund von Datentypenkonversionen im Servo ist der Sollwert des Motors im Negativen invertiert (z.B. -400 -> -32'368 und -30'000 -> -2768).
 
 
 ## g_invKin.py

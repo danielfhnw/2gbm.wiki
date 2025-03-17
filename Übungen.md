@@ -51,8 +51,10 @@ Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen,
 
 ## f_inv_remap.py
 
+
+
 ## g_invKin.py
-Als Einstieg soll die Rückwärtskinematik für den Motor 2 im Koordinatensystem 3 berechnet werden.
+Als Einstieg soll die Rückwärtstransformation für den Motor 2 im Koordinatensystem 3 berechnet werden.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinG.drawio.png)
 
@@ -62,7 +64,16 @@ Als Output wird die Sollposition des Motors 2 gewünscht.
 
 ## h_check_workspace.py
 
+
+
 ## i_invKin.py
+Schlussendlich soll die Rückwärtstransformation für das gesamte 2GBM im Koordinatensystem 1 berechnet werden.
+
+![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinI.drawio.png)
+
+Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
+
+Als Output werden die Sollpositionen der Motoren gewünscht.
 
 # Synchronisierte Bewegungen
 Das Ziel dieser Übungsserie ist, die Bewegungen der beiden Motoren so aufeinander abzustimmen, dass sie gleichzeitig fertig sind.

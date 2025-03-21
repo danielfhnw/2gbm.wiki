@@ -41,6 +41,14 @@ python \path\to\set_position_servo.py 100 200
 ```
 So wird der Motor 1 auf die Position 100 und der Motor 2 auf die Position 200 bewegt.
 
+## set_speed.py
+Dieses Skript kann dazu verwendet werden, um die Motoren mit einer gewünschten Sollgeschwindigkeit zu bewegen.
+```
+python \path\to\set_speed.py 200
+```
+So wird der Motor 1 mit Geschwindigkeit 200 bewegt.
+
+
 ### zero_motors.py
 Dieses Skript setzt die Positionsoffsets im Servomodus entsprechend der Motorposition. Empfehlenswert ist der Einsatz nach `reset_offset.py`.
 

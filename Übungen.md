@@ -100,3 +100,10 @@ Da in gewissen Anwendungen eine Maximalgeschwindigkeit nicht überschritten werd
 Die Inputs in die Funktion sind die unskalierten Sollgeschwindigkeiten.
 
 Als Output werden die beiden skalierten Sollgeschwindigkeiten gewünscht.
+
+# P2P-Bewegungen
+Das Ziel dieser Übungsserie ist, dass ein vordefinierter Pfad in P2P-Bewegungen abgefahren werden kann.
+
+## l_moveP2P.py
+Da aus den vorherigen Übungen die Grundbausteine erarbeitet sind, gilt es nun diese zusammenzuhängen. 
+In dieser Übung sollen die Punkte aus dem JSON-File sequentiell angefahren werden.

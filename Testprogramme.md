@@ -28,6 +28,9 @@ Dieses Skript gibt die Positionen der Motoren im Servo-Modus zurück
 Dieses Skript greift die Joystick-Daten vom Nano ab und gibt sie auf dem Terminal aus. 
 Das Programm kann mittels `Ctrl+C` abgebrochen werden.
 
+### P2P_utils.py
+Dieses Modul bietet die nötigen Funktionen für die [Übung L](https://github.com/danielfhnw/2gbm/wiki/%C3%9Cbungen#l_movep2ppy).
+
 ### ping.py
 Dieses Skript probiert alle IDs von 1-20 durch und zeigt welche Motoren angehängt sind.
 

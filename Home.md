@@ -11,3 +11,4 @@ Folgende Links führen zu den weiteren Informationen in diesem Wiki:
 Weitere nützliche Links:
 - [Waveshare Wiki ST3215](https://www.waveshare.com/wiki/ST3215_Servo)
 - [Waveshare Wiki Bus Servo Adapter](https://www.waveshare.com/wiki/Bus_Servo_Adapter_(A))
+- [Git Tutorial](https://www.w3schools.com/git/default.asp?remote=github)

@@ -7,3 +7,7 @@ Die Übungen können unter den folgenden Links gefunden werden:
 Folgende Links führen zu den weiteren Informationen in diesem Wiki:
 - [Testprogramme](https://github.com/danielfhnw/2gbm/wiki/Testprogramme)
 - [Fehlersuche](https://github.com/danielfhnw/2gbm/wiki/Fehlersuche)
+
+Weitere nützliche Links:
+- [Waveshare Wiki ST3215](https://www.waveshare.com/wiki/ST3215_Servo)
+- [Waveshare Wiki Bus Servo Adapter](https://www.waveshare.com/wiki/Bus_Servo_Adapter_(A))

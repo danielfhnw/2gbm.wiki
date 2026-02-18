@@ -8,6 +8,7 @@ Mögliche Ursachen:
 - Falsche Motor ID
 - Motor nicht eingesteckt
 - Keine 12V Speisespannung am Board
+- Falscher COM-Port im .env File
 
 ### Kommunikationsproblem mit dem Arduino
 ```

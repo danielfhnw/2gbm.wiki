@@ -32,3 +32,10 @@ Mögliche Ursachen:
 - Bibliotheken nicht in virtuellem Environement installiert
 - doppelter .venv Ordner / doppeltes virutal Environement
 - System-Python-Pfad anstelle des virtuellen Environements verwendet
+
+### Motorenfehler / -warnung
+```
+Overheat error !
+```
+Mögliche Ursachen:
+- Motor überhitzt --> ausstecken, abkühlen lassen und nochmal probieren

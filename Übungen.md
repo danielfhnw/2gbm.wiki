@@ -11,20 +11,20 @@ Bevor mit der Vorwärtstransformation begonnen werden kann, müssen die Winkel a
 Der Input in die Funktion ist ein Positionswert des Encoders zwischen 0 und 4096. Dieser ist aufgrund der Montage des Motors nicht auf das Koordinatensystem ausgerichtet. Die Nullpunktlage kann aus dem obenstehenden Bild abgeleitet werden. Die Drehrichtung soll entsprechend der [Rechte-Hand-Regel](https://de.wikipedia.org/wiki/Drei-Finger-Regel) implementiert werden.
 
 ## b_forwKin.py
-Als einfacher Einstieg wird nur ein Teil der Vorwärtstransformation betrachtet. Es gilt die Position der Zeigerspitze im Koordinatensystem 3 zu berechnen. Dazu wurde bereits ein Punkt p definiert, der die Zeigerspitze in der Nullpunktlage beschreibt. In dieser sowie den folgenden Übungen dieser Übungsserie soll nur die Funktion `forward_kinematics` bearbeitet werden.
+Als einfacher Einstieg wird nur ein Teil der Vorwärtstransformation betrachtet. Es gilt die Position der Zeigerspitze im Koordinatensystem 3 zu berechnen. Dazu wurde bereits ein Punkt p definiert, der die Zeigerspitze in der Nullpunktlage beschreibt. In dieser sowie den folgenden Übungen dieser Übungsserie soll nur die Funktion `get_tcp_position()` der Klasse `Robot` bearbeitet werden.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeB.drawio.png)
 
-Der Input in die Funktion ist der Encoderwert des Motors 2. Dieser wird mit der zuvor erstellten Funktion in $\theta_2$ umgerechnet.
+Der Input in die Funktion sind die mit der zuvor erstellten Funktion umgerechneten Motorpositionen $\theta_1$ und $\theta_2$.
 
-Als Output wird der um $\theta_2$ gedrehte Punkt p gewünscht. Dies entspricht der Position der Zeigerspitze im Koordinatensystem 3.
+Als Output werden die Koordinaten des um $\theta_2$ gedrehte Punkt p gewünscht. Dies entspricht der Position der Zeigerspitze im Koordinatensystem 3.
 
 ## c_forwKin.py
 Damit nicht nur Rotationen sondern auch Translationen einheitlich berechnet werden können, werden homogene Koordinaten und somit 4x4-Transformationsmatrizen eingeführt. Der Punkt p wird in den Nullpunkt vom Koordinatensystem 5 verschoben und dient als TCP. In dieser Übung soll nun die Position der Zeigerspitze im Koordinatensystem 2 berechnet werden. Dazu muss die zuvor erarbeitete Rotation noch um eine Translation erweitert werden. Der Abstand zwischen den Drehpunkten der Motoren beträgt 75 mm.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeC.drawio.png)
 
-Der Input in die Funktion ist erneut der Encoderwert des Motors 2.
+Der Input sind weiterhin die Motorpositionen.
 
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 2 gewünscht.
 
@@ -33,14 +33,14 @@ Die zuvor erarbeitete Transformationskette soll nun um die Rotation des Motors 1
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/KoordinatensystemeD.drawio.png)
 
-Die Inputs in die Funktion sind der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
+Der Input sind weiterhin die Motorpositionen.
 
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 1 gewünscht.
 
 ## e_forwKin.py
 Zum Schluss muss noch der Abstand zwischen Joystick und Drehpunkt des Motors 1 als Translation ergänzt werden. Der Abstand beträgt 66 mm.
 
-Die Inputs in die Funktion sind erneut der Encoderwert des Motors 2 und der Encoderwert des Motors 1.
+Der Input sind weiterhin die Motorpositionen.
 
 Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 

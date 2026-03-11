@@ -50,11 +50,11 @@ Als Output wird die Position der Zeigerspitze im Koordinatensystem 0 gewünscht.
 Das Ziel dieser Übungsserie ist, die Rückwärtstransformation so zu berechnen, dass die entsprechenden Motorpositionen für eine gegebene Position der Zeigerspitze angefahren werden können.
 
 ## f_inv_remap.py
-Bevor mit der Rückwärtstransformation begonnen werden kann, müssen die Sollpositionen der Motoren aus den Sollwinkeln berechnet werden können. Dazu sind die beiden Funktionen `get_servo1` und `get_servo2` zu implementieren. Damit kein Offset mitgerechnet werden muss, bietet sich [zero_motors.py](https://github.com/danielfhnw/2gbm/wiki/Testprogramme#zero_motorspy) an, um die Motoren zu nullen.
+Bevor mit der Rückwärtstransformation begonnen werden kann, müssen die Sollpositionen der Motoren aus den Sollwinkeln berechnet werden können. Dazu ist die Funktion `set_positon` in der Klasse `Motor.py` zu implementieren.
 
 Der Input in die Funktion ist ein Sollwinkel in Radianten.
 
-Als Output wird die Sollposition des jeweiligen Motors gewünscht. ACHTUNG: Aufgrund von Datentypenkonversionen im Servo ist der Sollwert des Motors im Negativen invertiert (z.B. -400 -> -32'368 und -30'000 -> -2768).
+Als Output wird die Sollposition des jeweiligen Motors gewünscht. ACHTUNG: Aufgrund von Datentypenkonversionen im Servo ist der Sollwert des Motors im Negativen invertiert (z.B. -400 -> -32'368 und -30'000 -> -2768). Dies wird allerdings bereits durch die Funktion `set_position_raw()` gehandelt.
 
 
 ## g_invKin.py
@@ -62,7 +62,7 @@ Als Einstieg soll die Rückwärtstransformation für den Motor 2 im Koordinatens
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinG.drawio.png)
 
-Die Inputs in die Funktion sind die x- und y-Koordinate des Zielpunktes.
+Der Input in die Funktion ist die gewünschte TCP in homogenen Koordinaten.
 
 Als Output wird die Sollposition des Motors 2 gewünscht.
 
@@ -71,7 +71,7 @@ Danach soll eine Funktion implementiert werden, die prüft, ob ein gewünschter 
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/Workspace.drawio.png)
 
-Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
+Die Inputs in die Funktion sind erneut die gewünschte TCP in homogenen Koordinaten und ein Boolean, ob die Ellenbogen links Konfiguration verwendet wird.
 
 Als Output entweder True oder False gewünscht, je nach dem ob der Punkt innerhalb oder ausserhalb des Arbeitsbereichs ist.
 
@@ -80,7 +80,7 @@ Schlussendlich soll die Rückwärtstransformation für das gesamte 2GBM zuerst i
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinI.drawio.png)
 
-Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
+Der Input in die Funktion ist erneut die gewünschte TCP in homogenen Koordinaten.
 
 Als Output werden die Sollpositionen der Motoren gewünscht.
 

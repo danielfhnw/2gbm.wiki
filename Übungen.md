@@ -59,6 +59,7 @@ Als Output wird die Sollposition des jeweiligen Motors gewünscht. ACHTUNG: Aufg
 
 ## g_invKin.py
 Als Einstieg soll die Rückwärtstransformation für den Motor 2 im Koordinatensystem 3 berechnet werden.
+Dazu ist die Funktion `set_tcp_position` in der Klasse `Robot.py` zu implementieren.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinG.drawio.png)
 

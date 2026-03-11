@@ -75,8 +75,8 @@ Die Inputs in die Funktion sind erneut die x- und y-Koordinate des Zielpunktes.
 
 Als Output entweder True oder False gewünscht, je nach dem ob der Punkt innerhalb oder ausserhalb des Arbeitsbereichs ist.
 
-## i_invKin.py
-Schlussendlich soll die Rückwärtstransformation für das gesamte 2GBM im Koordinatensystem 1 berechnet werden.
+## g_invKin.py (Fortsetzung)
+Schlussendlich soll die Rückwärtstransformation für das gesamte 2GBM zuerst im Koordinatensystem 1 und anschliessend im Koordinatensystem 0 berechnet werden.
 
 ![](https://raw.githubusercontent.com/wiki/danielfhnw/2gbm/images/InvKinI.drawio.png)
 
